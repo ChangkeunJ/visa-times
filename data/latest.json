@@ -1,12 +1,12 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "coverage": {
   "open": 104,
   "readings": 484,
   "subclasses": 53,
-  "runs": 106,
+  "runs": 107,
   "since": "2026-09-01 14:07:20.639295+00",
-  "latest": "2026-12-15 15:16:35.140582+00",
+  "latest": "2026-12-16 09:26:08.982975+00",
   "published": "2026-11-27"
  },
  "slowest": [
@@ -777,7 +777,7 @@
   },
   {
    "subclass": "188",
-   "name": "Business Innovation and Investment (provisional) visa",
+   "name": "Business Innovation and Investment (Provisional) visa Entrepreneur stream",
    "stream": "Business Innovation Extension",
    "p50": [
     "7 Months",
