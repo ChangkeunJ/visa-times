@@ -1,12 +1,12 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "coverage": {
   "open": 104,
   "readings": 484,
   "subclasses": 53,
-  "runs": 107,
+  "runs": 108,
   "since": "2026-09-01 14:07:20.639295+00",
-  "latest": "2026-12-16 09:26:08.982975+00",
+  "latest": "2026-12-17 01:42:49.136354+00",
   "published": "2026-11-27"
  },
  "slowest": [
@@ -26,7 +26,7 @@
   },
   {
    "subclass": "132",
-   "name": "Business Talent (Permanent) visa",
+   "name": "Business Talent (Venture Capital Entrepreneur stream) visa",
    "stream": "Significant Business History",
    "p50": "67 Months",
    "p90": "70 Months"
