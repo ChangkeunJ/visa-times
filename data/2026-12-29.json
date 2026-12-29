@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-29",
+ "coverage": {
+  "open": 104,
+  "readings": 484,
+  "subclasses": 53,
+  "runs": 120,
+  "since": "2026-09-01 14:07:20.639295+00",
+  "latest": "2026-12-29 03:29:10.24527+00",
+  "published": "2026-11-27"
+ },
+ "slowest": [
+  {
+   "subclass": "117",
+   "name": "Orphan relative",
+   "stream": "",
+   "p50": "71 Months",
+   "p90": "92 Months"
+  },
+  {
+   "subclass": "189",
+   "name": "Skilled Independent visa (Points-tested)",
+   "stream": "New Zealand",
+   "p50": "56 Months",
+   "p90": "71 Months"
+  },
+  {
+   "subclass": "132",
+   "name": "Business Talent (Venture Capital Entrepreneur stream) visa",
+   "stream": "Significant Business History",
+   "p50": "67 Months",
+   "p90": "70 Months"
+  },
+  {
+   "subclass": "101",
+   "name": "Child visa",
+   "stream": "",
+   "p50": "23 Months",
+   "p90": "34 Months"
+  },
+  {
+   "subclass": "300",
+   "name": "Prospective marriage visa",
+   "stream": "",
+   "p50": "22 Months",
+   "p90": "33 Months"
+  }
+ ],
+ "moved": [],
+ "stopped": [
+  {
+   "subclass": "159",
+   "name": "",
+   "updated": "2023-08-31"
+  },
+  {
+   "subclass": "476",
+   "name": "Skilled Recognised Graduate visa",
+   "updated": "2024-12-18"
+  }
+ ]
+}
